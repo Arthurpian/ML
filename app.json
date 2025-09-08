@@ -12,6 +12,14 @@
       "resizeMode": "contain",
       "backgroundColor": "#ffffff"
     },
+     "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "O app precisa de acesso às suas fotos para permitir que você selecione uma imagem."
+        }
+      ]
+    ],
     "ios": {
       "supportsTablet": true
     },
